@@ -1,4 +1,3 @@
-#### (English version comes after the Chinese)
 ## 背景
 每次想從智能手機查閱巴士到站時間，只有使用官方提供的app，但需要讀取不必要的廣告，浪費時間。
 
