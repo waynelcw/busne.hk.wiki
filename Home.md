@@ -31,3 +31,8 @@ Since he spent all his money for coffee so he has to walk to home.
 
 ## Goal
 Build a cross-platform, convenient bus tracking app that serves the daily needs of HKers.
+
+## Planned Tech Stack
+- ReactJS
+- Material UI 
+- Material Design
