@@ -12,13 +12,13 @@ Welcome to the BusNe.hk wiki!
 - Material Design
 
 # The Road Map
-## UI Prototype & Mockup
+## 1. UI Prototype & Mockup
 Basic Layout built and clickable
 - Homepage
 - Add page
 - Edit page
 
-## MVP
+## 2. MVP
 App works with successful API calls
 - User can add bus stop to main page
   - User can search for bus route and get bus routes
@@ -27,13 +27,13 @@ App works with successful API calls
 - User can refresh single bus ETA time on main page
 - User can refresh all bus ETA times on main page
 
-## v0.1.0
+## 3. v0.1.0
 Handled all API error calls
 
-## v0.1.1
+## 4. v0.1.1
 Implement customise tag feature
 
-## v0.1.2
+## 5. v0.1.2
 Fine tune all UX features
 - loading screen
 - time of getting result
