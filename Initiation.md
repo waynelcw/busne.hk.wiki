@@ -1,7 +1,8 @@
 #### (English version comes after the Chinese)
 ## 背景
 每次想從智能手機查閱巴士到站時間，只有使用官方提供的app，但需要讀取不必要的廣告，浪費時間。
-其實作為公共服務的直接受益者，再額外賺取廣告費實屬無理。
+
+其實作為公共服務的直接受益者，再額外賺取廣告費，有見鄰近國家亦無此情況，為私利降低人民生產力實屬無理。
 
 而且本人屬性急之人，打開一個app下一微秒就想獲得所需資訊，不想浪費所剩無幾的數據，及珍貴的光陰(香港人真係好chur)。
 
@@ -31,8 +32,3 @@ Since he spent all his money for coffee so he has to walk to home.
 
 ## Goal
 Build a cross-platform, convenient bus tracking app that serves the daily needs of HKers.
-
-## Planned Tech Stack
-- ReactJS
-- Material UI 
-- Material Design
