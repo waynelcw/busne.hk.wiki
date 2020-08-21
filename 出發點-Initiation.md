@@ -12,6 +12,9 @@
 ## 目標
 可以跨平台、快捷地追蹤巴士停站時間的工具，供香港人**每日使用**
 
+新增自訂功能，現有想法：
+- 自定義標籤
+
 ## Background
 translation error
 
@@ -30,3 +33,6 @@ Since he spent all his money for coffee so he has to walk to home.
 
 ## Goal
 Build a cross-platform, convenient bus tracking app that serves the daily needs of HKers.
+
+Introduce new features. Current idea:
+- Customised tag
