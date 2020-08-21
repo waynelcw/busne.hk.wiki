@@ -2,7 +2,7 @@
 
 # 需要的幫忙 Things that need help (listed in order of priority)
 
-- [ ] **創造一個更整潔、實用的UI，手繪皆可 / Refine the current Wireframe. Hand ** ([Link to the current wireframe](https://github.com/waynelcw/BusNe.hk/wiki/%E4%BB%8B%E9%9D%A2%E6%A1%86%E7%A8%BF-WireFrames))
+- [ ] **創造一個更整潔、實用的UI，手繪皆可 / Refine the current Wireframe. Hand** ([Link to the current wireframe](https://github.com/waynelcw/BusNe.hk/wiki/%E4%BB%8B%E9%9D%A2%E6%A1%86%E7%A8%BF-WireFrames))
 > 挑戰Challenge: 
 > * 相比起要外觀，按鈕及顯示資訊的位置更為重要，如何一眼看便明白，按鈕位置變得人性化，如跟應用一些日常用品的設計哲學，現有城/新巴app亦是一個好例子。
 > * Rather than making it beautiful, the positioning of the buttons and display are more critical. The buttons should be intuitive and the presentation should to be easy to read with just one glance.
