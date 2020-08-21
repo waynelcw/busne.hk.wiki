@@ -1,11 +1,21 @@
 Welcome to the BusNe.hk wiki!
 
-# 需要的幫忙 Things that need help
-- [ ] 昇華現在的UI，希望更整潔、美觀，手繪皆可([Current](https://github.com/waynelcw/BusNe.hk/wiki/%E4%BB%8B%E9%9D%A2%E6%A1%86%E7%A8%BF-WireFrames)) Refine the current Wireframe
-- [ ] Confirm the current tech stack work with the current UI and let me know
-- [ ] 一部測試用iPhone An iPhone for testing
-- [ ] 改寫無厘頭的[Initiation page](https://github.com/waynelcw/BusNe.hk/wiki/%E5%87%BA%E7%99%BC%E9%BB%9E-Initiation) Refine the initiation page
+# 需要的幫忙 Things that need help 
 
+
+- [ ] **創造一個更整潔、實用的UI，手繪皆可 / Refine the current Wireframe** ([Link to the current wireframe](https://github.com/waynelcw/BusNe.hk/wiki/%E4%BB%8B%E9%9D%A2%E6%A1%86%E7%A8%BF-WireFrames))
+> 挑戰Challenge: 
+> * 相比起要外觀，按鈕及顯示資訊的位置更為重要，如何一眼看變明白，按鈕位置跟一些日常用品的設計哲學融為一體。
+> * Rather than making it beautiful, the positionings of the buttons and display are more critical. The buttons should be intuitive and the presentation should to be easy to read with just one glance.
+
+
+- [ ] **Confirm the current tech stack work with the current UI and PM Wayne**
+
+- [ ] **一部測試用iPhone / An iPhone for testing**
+> 挑戰Challenge: Better to get one that's not being used any more in case I want to do some crazy experiment
+
+- [ ] (Not important) 改寫無厘頭的[Initiation page](https://github.com/waynelcw/BusNe.hk/wiki/%E5%87%BA%E7%99%BC%E9%BB%9E-Initiation) / Refine the initiation page
+> 挑戰Challenge: Make it more confusing yet fun to read. 
 # Planned Tech Stack
 - ReactJS
 - Material UI
