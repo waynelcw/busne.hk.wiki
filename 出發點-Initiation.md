@@ -25,7 +25,7 @@ To go home, there are 2 bus options for him.
 The stop of one of them is on the left and one on the right.🤔
 
 He wants to know which bus comes first.
-He opens the common bus app in his phone and takes ages to load. Finally when the result shows up, it is a full-sized banner ad!😨
+He opens the common bus app on his phone and it takes ages to load. Finally when the result shows up, it is a full-sized banner ad!😨
 
 Then he closes the ad to get the arrival time of the buses as wished. When he just gets the result, 2 buses pass by and he misses both of them.🤯
 
