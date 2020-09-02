@@ -1,15 +1,19 @@
-## Planned Tech Stack
-- Language: ReactJS
-- Libraries: Material UI, Material Design
-- Continuous Deployment:  Netlify(TBC)
+## 目標
+建立一個快捷追蹤巴士時間的web app，最低讀取時間及最簡潔方便的UI
+A bus-tracking web app with highest performance and minimal design
 
-## 暫時的目標使用者  Current Target User
+### 暫時的目標使用者  Current Target User
 - 每天乘搭巴士的上班族
 問題：廣告很廢時，亦可能誤點廣告令單單獲取巴士到站時間這件事浪費更多時間
 - 老花長者 或 放大字型的Samsung/iPhone使用者
 問題：利用電話原生OS放大字型功能後，廣告不相容，令原來關閉按鈕消失於螢幕中，根本不能使用官方的APP
 - 舊電話用家
 問題：介面生成錯誤，按鈕都沒有出現在螢幕中
+
+## Planned Tech Stack
+- Language: ReactJS
+- Libraries: Material UI, Material Design
+- Continuous Deployment:  Netlify(TBC)
 
 ## 需要的幫忙 Things that need help 
 _(Listed in order of priority)_
