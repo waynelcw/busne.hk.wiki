@@ -3,9 +3,9 @@
 _(Listed in order of priority)_
 
 
-#### 1. [Design] 創造一個更整潔、實用的UI，手繪皆可 / Refine the current Wireframe. Hand ([Link to the current wireframe](https://github.com/waynelcw/BusNe.hk/wiki/%E4%BB%8B%E9%9D%A2%E6%A1%86%E7%A8%BF-WireFrames))
+#### 1. [Design] 創造一個更整潔、實用的UI / Refine the current Wireframe ([Link to the current wireframe](https://github.com/waynelcw/BusNe.hk/wiki/%E4%BB%8B%E9%9D%A2%E6%A1%86%E7%A8%BF-WireFrames))
 ##### 挑戰Challenge: 
-* 相比起要外觀，按鈕及顯示資訊的位置更為重要，如何一眼看便明白，按鈕位置變得人性化，如跟應用一些日常用品的設計哲學，現有城/新巴app亦是一個好例子。
+* 相比起要外觀，按鈕及顯示資訊的位置更為重要，如何一眼看便明白，按鈕位置變得人性化，如跟應用一些日常用品的設計哲學。
 * Rather than making it beautiful, the positioning of the buttons and display are more critical. The buttons should be intuitive and the presentation should to be easy to read with just one glance.
 
 #### 2.  [Tech] Confirm the current tech stack work with the current UI and check the box
@@ -15,7 +15,7 @@ _(Listed in order of priority)_
 - [ ] Any potential issues when applying keyword tree, **trie**(Ref: [T9 input](https://courses.cs.washington.edu/courses/cse303/09wi/homework/T9files/T9_Tries.pdf)), for searching bus routes with Material-UI?
 
 #### 3.  [Muggle] 一部測試用iPhone / An iPhone for testing
-##### 挑戰Challenge: Better to get one that's not being used any more in case I want to do some crazy experiment
+##### 挑戰Challenge: Better to get one that's not being used any more in case I want to do some experiments
 
 ***
 
