@@ -39,6 +39,6 @@ _(Listed in order of priority)_
 
 ***
 
-所有的開發工作有歡迎大家參與，歡迎查看[Project看板](https://github.com/waynelcw/BusNe.hk/projects/1)
+所有的開發工作都歡迎大家參與，歡迎查看[Project看板](https://github.com/waynelcw/BusNe.hk/projects/1)
 <br />Other development tasks are also open for contributions! Please check the [project kanban](https://github.com/waynelcw/BusNe.hk/projects/1).
 
