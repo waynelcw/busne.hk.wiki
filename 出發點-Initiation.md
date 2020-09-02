@@ -6,18 +6,6 @@
 
 另外，據報此app在一部分的手機，會經常出現介面載入混亂，而不能使用的情況。
 
-## 背景(動人故事版本)
-(見英文)
-
-## 目標
-可以跨平台、快捷地追蹤巴士停站時間的工具，供香港人**每日使用**
-
-新增自訂功能，現有想法：
-- 自定義標籤
-
-## Background
-translation error
-
 ## Background - The very touching story
 
 Wayne is a good employee. He works late.
@@ -30,6 +18,12 @@ He opens the common bus app on his phone and it takes ages to load. Finally when
 Then he closes the ad to get the arrival time of the buses as wished. When he just gets the result, 2 buses pass by and he misses both of them.🤯
 
 Since he spent all his money for coffee so he has to walk to home.
+
+## 目標
+可以跨平台、快捷地追蹤巴士停站時間的工具，供香港人**每日使用**
+
+新增自訂功能，現有想法：
+- 自定義標籤
 
 ## Goal
 Build a cross-platform, convenient bus tracking app that serves the daily needs of HKers.
