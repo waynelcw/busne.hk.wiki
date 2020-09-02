@@ -10,7 +10,7 @@ A bus-tracking web app with highest performance and minimal design
   - 問題：利用電話原生OS的放大字型功能後，加插的廣告會不相容，令原來關閉按鈕消失於螢幕中，根本不能繼續使用官方的APP
   - 解決：省去廣告，及考慮提供字型控制的選項
 - 舊電話用家
-  - 問題：介面生成錯誤，按鈕都沒有出現在螢幕中
+  - 問題：官方APP介面生成錯誤，按鈕都沒有出現在螢幕中，無法繼續使用
   - 解決：Progressive Web App的方法向後容性Backward Compatibility相對很強，兼容對舊智能手機
 
 ## Planned Tech Stack
