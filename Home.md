@@ -18,6 +18,8 @@ A bus-tracking web app with highest performance and minimal design
 - Libraries: Material UI, Material Design
 - Continuous Deployment:  Netlify(TBC)
 
+---
+
 ## 需要的幫忙 Things that need help 
 _(Listed in order of priority)_
 
