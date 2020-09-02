@@ -17,9 +17,6 @@ _(Listed in order of priority)_
 #### 3.  [Muggle] 一部測試用iPhone / An iPhone for testing
 ##### 挑戰Challenge: Better to get one that's not being used any more in case I want to do some crazy experiment
 
-#### 4. [Muggle] 改寫無厘頭的[Initiation page](https://github.com/waynelcw/BusNe.hk/wiki/%E5%87%BA%E7%99%BC%E9%BB%9E-Initiation) / Refine the initiation page**
-##### 挑戰Challenge: Make it more confusing yet fun to read. 
-
 ***
 
 所有的開發工作有歡迎大家參與，歡迎查看[Project看板](https://github.com/waynelcw/BusNe.hk/projects/1)
