@@ -1,5 +1,5 @@
 ## 目標
-建立一個快捷追蹤巴士時間的web app，最低讀取時間及最簡潔方便的UI
+建立一個快捷追蹤巴士時間的web app，最低讀取時間及最簡潔方便的UI<br />
 A bus-tracking web app with highest performance and minimal design
 
 ### 暫時的目標使用者  Current Target User
