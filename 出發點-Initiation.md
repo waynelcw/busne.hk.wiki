@@ -6,7 +6,7 @@
 
 另外，據報此app在一部分的手機，會經常出現介面載入混亂，而不能使用的情況。
 
-## Background - The very touching story
+## Background - A very touching story
 
 Wayne is a good employee. He works late.
 To go home, there are 2 bus options for him.
