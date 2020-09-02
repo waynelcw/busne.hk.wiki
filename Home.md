@@ -3,12 +3,15 @@
 A bus-tracking web app with highest performance and minimal design
 
 ### 暫時的目標使用者  Current Target User
-- 每天乘搭巴士的上班族
-問題：廣告很廢時，亦可能誤點廣告令單單獲取巴士到站時間這件事浪費更多時間
+- 每天乘搭巴士的上班族及Wayne
+  - 問題：官方App的廣告很廢時及會隨機顯示(特別網絡緩慢時)，很可能誤點廣告令單單獲取巴士到站時間這件事浪費更多人生時間
+  - 解決：省去廣告，每天省下10秒時間，一年可以省下1.5小時
 - 老花長者 或 放大字型的Samsung/iPhone使用者
-問題：利用電話原生OS放大字型功能後，廣告不相容，令原來關閉按鈕消失於螢幕中，根本不能使用官方的APP
+  - 問題：利用電話原生OS放大字型功能後，廣告不相容，令原來關閉按鈕消失於螢幕中，根本不能使用官方的APP
+  - 解決：省去廣告，及考慮提供字型控制的選項
 - 舊電話用家
-問題：介面生成錯誤，按鈕都沒有出現在螢幕中
+  - 問題：介面生成錯誤，按鈕都沒有出現在螢幕中
+  - 解決：Progressive Web App的方法向後容性Backward Compatibility相對很強，兼容對舊智能手機
 
 ## Planned Tech Stack
 - Language: ReactJS
