@@ -1,3 +1,8 @@
+## Planned Tech Stack
+- Language: ReactJS
+- Libraries: Material UI, Material Design
+- Deploy:  Netlify
+
 
 ## 需要的幫忙 Things that need help 
 _(Listed in order of priority)_
@@ -21,11 +26,4 @@ _(Listed in order of priority)_
 
 所有的開發工作有歡迎大家參與，歡迎查看[Project看板](https://github.com/waynelcw/BusNe.hk/projects/1)
 <br />Other development tasks are also open for contributions! Please check the [project kanban](https://github.com/waynelcw/BusNe.hk/projects/1).
-
-
-## Planned Tech Stack
-- ReactJS
-- Material UI
-- Material Design
-
 
