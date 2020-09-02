@@ -12,7 +12,7 @@ _(Listed in order of priority)_
 ##### Outstanding items: 
 - [ ] Is drag & drop do-able on a web app with Material UI?
 - [ ] Can text labels (customised tags) be auto scaled?
-- [ ] Any potential issues when applying keyword tree, **trie**(Ref: [T9 input](https://courses.cs.washington.edu/courses/cse303/09wi/homework/T9files/T9_Tries.pdf)), for searching bus routes works well for Material-UI?
+- [ ] Any potential issues when applying keyword tree, **trie**(Ref: [T9 input](https://courses.cs.washington.edu/courses/cse303/09wi/homework/T9files/T9_Tries.pdf)), for searching bus routes with Material-UI?
 
 #### 3.  [Muggle] 一部測試用iPhone / An iPhone for testing
 ##### 挑戰Challenge: Better to get one that's not being used any more in case I want to do some crazy experiment
